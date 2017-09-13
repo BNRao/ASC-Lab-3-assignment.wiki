@@ -12,6 +12,10 @@ Login Page
 
 Sigin with Google page
 
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab%203%20gsignin.png)
+
+Register Page
+
 
 
 Question 3:
