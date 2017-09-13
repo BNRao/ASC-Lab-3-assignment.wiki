@@ -6,6 +6,14 @@ Create Login to your application using Social login by using any of the OAuth 2.
 
 In login page we have 2 buttons and 1 GsignIn . On giving emailid and password and clicking on login button it can redirect to home page . On clicking on GsignIn button we can redirect to google signin page and once we complete logging in it navigates go to home page. Register button redirects to Register page.
 
+Login Page
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab3%20login.png)
+
+Sigin with Google page
+
+
+
 Question 3:
 
 Application should have good UI/UX. Design a good UI using a wireframe tool.
