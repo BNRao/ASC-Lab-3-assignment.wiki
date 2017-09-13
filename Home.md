@@ -24,4 +24,10 @@ Application should have good UI/UX. Design a good UI using a wireframe tool.
 
 Wireframe for Login page , register page
 
+Login Page
+
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab3%20wf%20login.png) 
+
+Register Page
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab3%20Register%20WF%20.png)
