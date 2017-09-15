@@ -16,7 +16,7 @@ Sigin with Google page
 
 Register Page
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab%203%20register.png)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/Lab%203%20register.png)
 
 Question 2:
 
