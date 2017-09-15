@@ -8,7 +8,7 @@ In login page we have 2 buttons and 1 GsignIn . On giving emailid and password a
 
 Login Page
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab3%20login.png)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/Lab3%20login.png)
 
 Sigin with Google page
 
