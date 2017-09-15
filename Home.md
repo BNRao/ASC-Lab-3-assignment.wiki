@@ -49,7 +49,7 @@ Register Page
 
 home page
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/wf%20youtube%20search.png)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/wf%20youtube%20search.png)
 
 Application mashup wireframe
 
