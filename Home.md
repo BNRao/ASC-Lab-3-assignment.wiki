@@ -12,7 +12,7 @@ Login Page
 
 Sigin with Google page
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab%203%20gsignin.png)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/Lab%203%20gsignin.png)
 
 Register Page
 
