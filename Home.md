@@ -32,8 +32,7 @@ screenshot of Homepage
 
 Screenshot of application after mashup
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Youtube%20videos.png)
-
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/Youtube%20videos.png)
 Question 3:
 
 Application should have good UI/UX. Design a good UI using a wireframe tool.
