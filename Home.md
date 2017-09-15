@@ -28,7 +28,7 @@ Mashup has been created using Youtube and Google translate API. As we know featu
 
 screenshot of Homepage
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/YOUTUBE%20search.png)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/YOUTUBE%20search.png)
 
 Screenshot of application after mashup
 
