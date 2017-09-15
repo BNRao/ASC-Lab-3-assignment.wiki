@@ -41,7 +41,7 @@ Wireframe for Login page , register page
 
 Login Page
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Documentation/Lab3%20wf%20login.png) 
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%203%20documentation/Lab3%20wf%20login.png)
 
 Register Page
 
