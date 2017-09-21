@@ -14,4 +14,6 @@ On clicking on GsignIn in login page it redirects to Google signin options and o
 3)Create an Android Application that uses any API of choice from the following page.
 Used an GoogleMapAPI key which gives direction from one place to another place
 
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%204/Documentation/Origin%20destination.png)
+
 4)UI designed with styles.
