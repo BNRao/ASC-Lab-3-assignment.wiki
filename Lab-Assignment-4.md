@@ -8,7 +8,7 @@ Developed a Login page with two text fields and three buttons. two text fields a
 
 2)OAuth Login:
 On clicking on GsignIn in login page it redirects to Google signin options and on successful login it opens Maps page.
-
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%204/Documentation/4th.PNG)
 
 
 3)Create an Android Application that uses any API of choice from the following page.
