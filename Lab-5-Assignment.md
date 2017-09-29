@@ -2,6 +2,12 @@ Create a creative Android application for detecting captured images a.Image shou
 
 Source code : https://github.com/BNRao/ASC-Lab-3-assignment/tree/master/Lab%205/Source
 
+Wireframe
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/wf%201.PNG)
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/wf%202.PNG)
+
 1. Open app to choose the photo 
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/upload.png)
@@ -18,9 +24,5 @@ Location
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/Location.png)
 
-Wireframe
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/wf%201.PNG)
-
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/wf%202.PNG)
 
