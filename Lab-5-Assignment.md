@@ -22,3 +22,7 @@ Picture details
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/Clarifai.png)
 
+Location
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/Location.png)
+
