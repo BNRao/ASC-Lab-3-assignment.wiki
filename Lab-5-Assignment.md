@@ -4,7 +4,6 @@ Source code : https://github.com/BNRao/ASC-Lab-3-assignment/tree/master/Lab%205/
 
 1. Open app to capture the photo from camera
 
-capturing the image
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%205/Documentation/upload.png)
 
 Upload the image for clarify
