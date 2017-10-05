@@ -32,6 +32,4 @@ Wireframe
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-04%20at%209.44.59%20PM.png)
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-04%20at%209.48.33%20PM.png)
-
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-04%20at%209.50.42%20PM.png)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-05%20at%201.02.08%20AM.png)
