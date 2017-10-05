@@ -42,9 +42,11 @@ Mashup
 
 Android
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/3rd.PNG)![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/6th.PNG)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/3rd.PNG)
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/4th-2.PNG)
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/6th.PNG)
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/5th.PNG)
 
