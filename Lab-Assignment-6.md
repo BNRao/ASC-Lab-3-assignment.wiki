@@ -16,9 +16,11 @@ Wireframe
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/login.PNG)
 
+
 2.Register Page
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/navya2-2.PNG)
+
 
 Validation 1 
 
@@ -32,9 +34,19 @@ Mashup
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-04%20at%209.43.51%20PM.png)
 
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/1st.PNG)
+
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-04%20at%209.44.59%20PM.png)
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/Screen%20Shot%202017-10-05%20at%201.02.08%20AM.png)
+
+Android
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/3rd.PNG)![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/6th.PNG)
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/4th-2.PNG)
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%206/Documentation/5th.PNG)
 
 Unit test cases
 
