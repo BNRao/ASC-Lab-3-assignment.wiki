@@ -6,11 +6,9 @@ Cordova Plugin- Cordova Plugin Splash Screen.
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/Cordova%20install.png)
 
-SplashScreen Delay, Fade SplashScreen Duration.
-
 SplashScreen.
 
-![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/SPLASH.jpg)
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/Splash.png)
 
 Login Screen.
 
@@ -29,3 +27,19 @@ On clicking any one, user can get location of it.
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/API1.PNG)
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/Api.PNG)
+
+Question 3: Use Yslow to analyse the performance of all your htmls.
+
+Answer: ##YSLOW
+
+Login page yslow
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/yslowl.PNG)
+
+Register page yslow 
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/yslowr.PNG)
+
+Home page yslow
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%207/Documentation/YSLOW.png)
