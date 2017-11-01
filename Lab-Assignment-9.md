@@ -8,7 +8,7 @@ High Performance: MongoDB provides high performance data persistence. It support
 High Availability: To provide high quality availability, MongoDb’s replication facility (known as replica sets) provide both automatic failover and data redundancy. A replica set is a group of MongoDB servers that maintain the same data set and provide both redundancy and increased data availability
 Automatic Scaling: MongoDB provides horizontal scalability as part of its core functionality. Automatic sharding distributes data across a cluster of machines, while replica sets can provide eventually-consistent reads for low-latency deployments
 
-Yelp account is created .
+Yelp account is created. An app is created we got client id and client secret.
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/Yelp.png)
 
