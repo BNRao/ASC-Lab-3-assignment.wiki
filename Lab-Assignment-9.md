@@ -12,9 +12,12 @@ Yelp account is created. An app is created we got client id and client secret.
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/Yelp.png)
 
+On giving city name , retrieving few restaurants
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/list.jpeg)
 
+CRUDE operations were performed. Creating the database, reading the data from database, deleting the data .
+Below are the screenshots :
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/Home.jpeg)
 
