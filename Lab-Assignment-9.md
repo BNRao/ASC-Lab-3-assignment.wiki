@@ -8,6 +8,9 @@ High Performance: MongoDB provides high performance data persistence. It support
 High Availability: To provide high quality availability, MongoDb’s replication facility (known as replica sets) provide both automatic failover and data redundancy. A replica set is a group of MongoDB servers that maintain the same data set and provide both redundancy and increased data availability
 Automatic Scaling: MongoDB provides horizontal scalability as part of its core functionality. Automatic sharding distributes data across a cluster of machines, while replica sets can provide eventually-consistent reads for low-latency deployments
 
+About Yelp : 
+Yelp is an American multinational corporation headquartered in San Francisco, California. It develops, hosts and markets Yelp.com and the Yelp mobile app, which publish crowd-sourced reviews about local businesses, as well as the online reservation service Yelp Reservations. The company also trains small businesses in how to respond to reviews, hosts social events for reviewers, and provides data about businesses, including health inspection scores.
+
 Yelp account is created. An app is created we got client id and client secret.
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/Yelp.png)
@@ -27,6 +30,11 @@ Below are the screenshots :
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/Search.jpeg)
 
+mLab is a fully managed cloud database service that hosts MongoDB databases. mLab runs on cloud providers Amazon, Google, and Microsoft Azure, and has partnered with platform-as-a-service providers.
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/mongodb1.png)
+
+![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/mongodb.png)
 
 
 Source Code link - https://github.com/BNRao/ASC-Lab-3-assignment/tree/master/Lab%209/Source
