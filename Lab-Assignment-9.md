@@ -32,7 +32,11 @@ Below are the screenshots :
 
 mLab is a fully managed cloud database service that hosts MongoDB databases. mLab runs on cloud providers Amazon, Google, and Microsoft Azure, and has partnered with platform-as-a-service providers.
 
+Data in mlab stored : 
+
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/mongodb1.png)
+
+Data in mlab after deleting one record
 
 ![](https://github.com/BNRao/ASC-Lab-3-assignment/blob/master/Lab%209/Documentation/mongodb.png)
 
